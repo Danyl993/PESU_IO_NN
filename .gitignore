@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Big data & model files
+data/
+checkpoints/
+*.keras
+*.h5
+
+# VS Code settings
+.vscode/
